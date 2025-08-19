@@ -1,0 +1,8 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "dist/docs",
+  "exclude": ["**/*.stories.tsx", "**/__tests__/**"],
+  "tsconfig": "tsconfig.json"
+}
+
+
